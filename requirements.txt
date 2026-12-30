@@ -1,0 +1,11 @@
+# Python 3.12; GPU wheel installation is documented in README.md.
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.46.3
+huggingface-hub==0.36.2
+tokenizers==0.20.3
+safetensors==0.8.0
+requests==2.34.2
+numpy==2.2.6
+Pillow==11.1.0
+matplotlib==3.10.1
