@@ -1,11 +1,5 @@
 # 实验五：多模态情感分析
 
-朱昕宇，10245501426。代码实现文本与图像配对的 `negative / neutral / positive` 三分类。GitHub 由本人上传；实验报告作为课程提交材料单独提供。
-
-完整代码、实际训练记录、消融结果与 511 条测试预测均已生成。上传内容包括代码、说明和实验结果，不包含原始数据、预训练权重、特征缓存或虚拟环境。
-
-本目录是“代码及可核验结果”版本，不是严格的最少文件集合。仅从头复现时需要 `code/`、`README.md`、`requirements.txt`；建议同时保留 `.gitignore` 和 `.gitattributes`。`results/` 可全部重新生成，保留它便于老师核对报告数字和现有预测；`delivery_manifest.json` 仅用于检查交付文件完整性。通过网页上传时不需要手动上传隐藏的 `.git/`。正式课程提交还需单独提供填写真实仓库地址后的 PDF 报告和 `results/test_predictions.txt`。
-
 ## 环境
 
 本次实际运行：Windows 11、Python 3.12.14、PyTorch 2.6.0+cu124、RTX 4060 Laptop GPU 8 GB。支持 CPU；首次提取特征需联网下载约 605 MB 的 CLIP 权重，另有分词器等小文件。
